@@ -2,7 +2,15 @@
 
 A one-screen studio dashboard for **byvalizada**: deals, contacts, tasks, messages, calendar and reports on tilted glass panels in front of an evening room. The interface is in Azerbaijani and the money is in manat.
 
+Live: https://byvalizada.github.io/prototype-dashboard/
+
 This is a prototype. Every company, person and amount in it is made up, and there is no server: changes are kept in your own browser.
+
+## Video
+
+A 23 second vertical film of the desktop version in use at a desk (1080x1920, with sound). Click the cover to play it.
+
+<a href="https://byvalizada.github.io/prototype-dashboard/media/byvalizada-dashboard.mp4"><img src="public/media/byvalizada-dashboard-cover.jpg" width="240" alt="Play the byvalizada dashboard video"></a>
 
 ## Stack
 
@@ -22,6 +30,8 @@ npm run dev
 | `npm run build` | Type check and production build into `dist/` |
 | `npm run preview` | Serve the production build locally |
 
+Every push to `main` builds the page and publishes it to GitHub Pages.
+
 ## Where things are
 
 | Path | What it is |
@@ -33,6 +43,7 @@ npm run dev
 | `src/components/` | Side menu, right-hand panels, dialogs, charts and small shared parts |
 | `src/hooks/motion.ts` | Counting numbers and the reduced motion check |
 | `src/styles/style.css` | All styles, including the tablet and phone layouts |
+| `public/media/` | The video and its cover. The page itself does not load them. |
 
 ## Behaviour
 
@@ -44,4 +55,4 @@ npm run dev
 
 ## Images and typeface
 
-The room behind the panels is AI-generated. Inter is under the SIL Open Font License.
+The room behind the panels is AI-generated, and so are the man and the desk in the video. The dashboard on the monitor is this page. Inter is under the SIL Open Font License.
